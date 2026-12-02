@@ -1,5 +1,7 @@
 # LocalDock for cPanel
 
+![LocalDock for Cursor and VS Code: the LocalWP workflow for WordPress sites on cPanel](docs/media/cover.png)
+
 A Cursor / VS Code extension that replicates the [LocalWP](https://localwp.com/) workflow for WordPress sites hosted on cPanel/WHM. Log in once, browse all your WordPress installs in the sidebar, pull a full copy locally, spin up a local WordPress environment in Docker, edit in Cursor, and push changes back — without leaving the editor.
 
 > Distributed as an installable `.vsix` via [GitHub Releases](https://github.com/incompletebiped/cursor-extension-localdock/releases).
